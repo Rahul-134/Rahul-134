@@ -1545,7 +1545,7 @@
  "leetcode": {
   "active_days": 185,
   "badges": 2,
-  "ranking": 1086347,
+  "ranking": 1080016,
   "solved": {
    "All": 167,
    "Easy": 87,
@@ -1554,10 +1554,10 @@
   },
   "streak": 60,
   "total": {
-   "All": 4129,
+   "All": 4133,
    "Easy": 978,
-   "Hard": 996,
-   "Medium": 2155
+   "Hard": 997,
+   "Medium": 2158
   }
  }
 }

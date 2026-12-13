@@ -66,12 +66,12 @@
 </details>
 
 <details>
-<summary><picture><img src="about/row-problems.svg" width="94%" align="absmiddle" alt="Problem solving: 160+ LeetCode problems solved. Tap to open." /></picture></summary>
+<summary><picture><img src="about/row-problems.svg" width="94%" align="absmiddle" alt="Problem solving: 170+ LeetCode problems solved. Tap to open." /></picture></summary>
 <br/>
 
 <div align="center">
 
-<a href="https://github.com/Rahul-134/leetcode-solutions-python"><img src="about/problem-solving.svg" width="100%" alt="160+ LeetCode problems solved, with 60+ of the solutions written up in leetcode-solutions-python, each one runnable, type-hinted and shipped with a built-in test case. Topics: arrays and hashing, strings, two pointers, sliding window, dynamic programming, bit manipulation." /></a>
+<a href="https://github.com/Rahul-134/leetcode-solutions-python"><img src="about/problem-solving.svg" width="100%" alt="170+ LeetCode problems solved, with 60+ of the solutions written up in leetcode-solutions-python, each one runnable, type-hinted and shipped with a built-in test case. Topics: arrays and hashing, strings, two pointers, sliding window, dynamic programming, bit manipulation." /></a>
 
 <a href="https://leetcode.com/Rahul_134"><img src="labels/link-leetcode-profile.svg" height="46" alt="Live on LeetCode" /></a>
 <a href="#leetcode"><img src="labels/link-stats-card.svg" height="46" alt="Jump to the LeetCode stats card" /></a>
@@ -262,7 +262,7 @@
 <h3 id="more-builds"><picture><img src="labels/h-more-builds.svg" width="100%" alt="More Builds" /></picture></h3>
 
 <a href="https://github.com/Rahul-134/virtual-arcade-zone"><img src="projects/virtual-arcade-zone.svg" width="49%" alt="Virtual Arcade Zone: seven console mini-games in pure core Java." /></a>
-<a href="https://github.com/Rahul-134/leetcode-solutions-python"><img src="projects/leetcode-solutions.svg" width="49%" alt="LeetCode Solutions: 160+ problems solved, 60+ written up in clean runnable Python." /></a>
+<a href="https://github.com/Rahul-134/leetcode-solutions-python"><img src="projects/leetcode-solutions.svg" width="49%" alt="LeetCode Solutions: 170+ problems solved, 60+ written up in clean runnable Python." /></a>
 
 <br/>
 

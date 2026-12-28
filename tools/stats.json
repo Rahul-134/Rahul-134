@@ -1466,12 +1466,12 @@
     ],
     [
      "2026-12-28",
-     0
+     1
     ]
    ],
    "current": {
-    "days": 5,
-    "end": "2026-12-27",
+    "days": 6,
+    "end": "2026-12-28",
     "start": "2026-12-23"
    },
    "first": "2025-08-28",
@@ -1481,8 +1481,8 @@
     "start": "2026-06-19"
    },
    "today": "2026-12-28",
-   "total": 736,
-   "year": 730
+   "total": 737,
+   "year": 731
   },
   "followers": 4,
   "issues": 0,
@@ -1523,9 +1523,9 @@
   "stars": 9
  },
  "leetcode": {
-  "active_days": 196,
+  "active_days": 197,
   "badges": 2,
-  "ranking": 1051703,
+  "ranking": 1045806,
   "solved": {
    "All": 174,
    "Easy": 92,
